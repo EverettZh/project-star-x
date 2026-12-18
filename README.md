@@ -1,11 +1,12 @@
 # Project Star X
 
-A cozy post-apocalyptic road-trip survival sandbox. This public repository documents the development process and selected technical prototypes; the production game remains separate.
+A personal, AI-assisted game development project exploring a cozy post-apocalyptic road-trip survival sandbox. Project Star X is a temporary project codename.
 
-## Milestone 001 — Browser proof of concept
+## Milestone 001 — Roadbound Prototype 01
 
-The initial prototype explores driving, on-foot exploration, scavenging, crafting and mobile-home decoration. Placeholder artwork is intentional; gameplay validation is pending.
+The original browser proof of concept demonstrates driving, on-foot movement, scavenging, furniture crafting, interior placement and local saves using HTML, CSS, JavaScript and Canvas. Placeholder graphics are intentional. Gameplay validation is pending.
 
-Next milestone: migrate the core gameplay loop to Godot.
+- [Download the original HTML prototype](prototypes/v0.1.0/index.html) and open it in a browser.
+- [Development log](development-logs/001-browser-prototype.md)
 
-Project Star X is a temporary development codename. Development is AI-assisted.
+This public portfolio records actual development progress rather than a fixed future roadmap.
