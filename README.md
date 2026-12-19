@@ -14,3 +14,7 @@ The original browser proof of concept demonstrates driving, on-foot movement, sc
 - [Development log](development-logs/001-browser-prototype.md)
 
 This public portfolio records actual development progress rather than a fixed future roadmap.
+
+## Godot prototype snapshot — December 19, 2026
+
+The [Godot prototype snapshot](prototypes/godot-snapshot-2026-12-19/) captures the current playable development build. Open its `project.godot` in Godot 4.4.1; the snapshot's README describes the controls and features. The working development repository is maintained separately.
