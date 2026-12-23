@@ -2,6 +2,19 @@
 
 A personal, AI-assisted game development project exploring a cozy post-apocalyptic road-trip survival sandbox. Project Star X is a temporary project codename.
 
+## Development update — 3D integration (December 22, 2026)
+
+The current development build moves Project Star X into a 3D presentation built with Godot 4.8 Standard and the Compatibility renderer. This is an early blockout: the world, buildings, camper, and characters are still being refined.
+
+- Explore two travel areas and buildings in first person, scavenge supplies, and face an outdoor zombie or choose Peaceful mode.
+- Drive the camper with acceleration, reversing, and steering from an exterior third-person camera.
+- Enter the camper in first person, use the cab seats and storage, and arrange furniture in an overhead decorating view. Its windows show a simplified view of the surrounding area.
+- The 3D presentation uses the existing 2D gameplay simulation and saves. The previous 2D presentation is retired for now, while older saves and furniture layouts remain supported.
+- Two-story buildings have taller exteriors; food boxes, blueprints, crafting, storage, audio, and separate creative saves have also been expanded.
+- The current build passed 33 headless Godot tests and a graphical 3D integration test. Visual polish and playtesting are ongoing.
+
+**Availability:** This update describes the separately maintained development build. The public Godot snapshot below is from December 19 and does not include the 3D integration.
+
 ## Milestone 001 — Roadbound Prototype 01
 
 The original browser proof of concept demonstrates driving, on-foot movement, scavenging, furniture crafting, interior placement and local saves using HTML, CSS, JavaScript and Canvas. Placeholder graphics are intentional. Gameplay validation is pending.
@@ -17,7 +30,7 @@ This public portfolio records actual development progress rather than a fixed fu
 
 ## Godot prototype snapshot — December 19, 2026
 
-The [Godot prototype snapshot](prototypes/godot-snapshot-2026-12-19/) captures the current playable development build. Open its `project.godot` in Godot 4.4.1; the snapshot's README describes the controls and features. The working development repository is maintained separately.
+The [Godot prototype snapshot](prototypes/godot-snapshot-2026-12-19/) captures the playable development build as it stood on that date. Open its `project.godot` in Godot 4.4.1; the snapshot's README describes the controls and features. The working development repository is maintained separately.
 
 Here are some gameplay image of the first godot prototype
 
