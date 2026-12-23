@@ -40,4 +40,8 @@ The current development build moves Project Star X into a 3D presentation built 
 
 **Availability:** This update describes the separately maintained development build. The public Godot snapshot below is from December 19 and does not include the 3D integration.
 
+![3D-v1-01](3D-v1-01)
+![3D-v1-02](3D-v1-02)
+![3D-v1-03](3D-v1-03)
+![3D-v1-04](3D-v1-04)
 
