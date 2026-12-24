@@ -1,6 +1,14 @@
 # Project Star X
 
-A personal, AI-assisted game development project exploring a cozy post-apocalyptic road-trip survival sandbox. Project Star X is a temporary project codename.
+Drive through quiet towns, search abandoned buildings, and turn a camper van into a home in a cozy post-apocalyptic survival sandbox. Project Star X is the working title of a personal, AI-assisted game development project.
+
+## Development update — A home on the road (December 23, 2026)
+
+The starter camper now has aged wood floors, sage panels, curtains and a furnished cab. From the driver's seat, you can watch the road through the windshield and see zombies wander past the side window. Switch to the overhead view to rearrange the furniture.
+
+There are now eight places to explore across two areas. Roadside has two houses and Star Freight. In Pine Crossing, you can search the aisles of Pine Mart, climb to the side gallery at Old Depot, or visit Brick House, Cedar Lodge and Buttercup Bungalow. The bungalow is the first single-story home. Each location remembers what you've collected.
+
+**Playable versions:** This update covers the private Godot 4.8 development build. The public downloads below are earlier snapshots. The latest public Godot snapshot is from December 19.
 
 ## Milestone 001 — Roadbound Prototype 01
 
@@ -19,7 +27,7 @@ This public portfolio records actual development progress rather than a fixed fu
 
 The [Godot prototype snapshot](prototypes/godot-snapshot-2026-12-19/) captures the playable development build as it stood on that date. Open its `project.godot` in Godot 4.4.1; the snapshot's README describes the controls and features. The working development repository is maintained separately.
 
-Here are some gameplay image of the first godot prototype
+Screenshots from the first Godot prototype
 
 ![snapshot_v2.1](snapshot_v2.1.png)
 ![snapshot_v2.2](snapshot_v2.2.png)
@@ -38,7 +46,7 @@ The current development build moves Project Star X into a 3D presentation built 
 - Two-story buildings have taller exteriors; food boxes, blueprints, crafting, storage, audio, and separate creative saves have also been expanded.
 - The current build passed 33 headless Godot tests and a graphical 3D integration test. Visual polish and playtesting are ongoing.
 
-**Availability:** This update describes the separately maintained development build. The public Godot snapshot below is from December 19 and does not include the 3D integration.
+**Availability:** This update describes the separately maintained development build. The public Godot snapshot above is from December 19 and does not include the 3D integration.
 
 ![3D-v1-01](3D-v1-01.png)
 ![3D-v1-02](3D-v1-02.png)
