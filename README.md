@@ -2,14 +2,6 @@
 
 Drive through quiet towns, search abandoned buildings, and turn a camper van into a home in a cozy post-apocalyptic survival sandbox. Project Star X is the working title of a personal, AI-assisted game development project.
 
-## Development update — A home on the road (December 23, 2026)
-
-The starter camper now has aged wood floors, sage panels, curtains and a furnished cab. From the driver's seat, you can watch the road through the windshield and see zombies wander past the side window. Switch to the overhead view to rearrange the furniture.
-
-There are now eight places to explore across two areas. Roadside has two houses and Star Freight. In Pine Crossing, you can search the aisles of Pine Mart, climb to the side gallery at Old Depot, or visit Brick House, Cedar Lodge and Buttercup Bungalow. The bungalow is the first single-story home. Each location remembers what you've collected.
-
-**Playable versions:** This update covers the private Godot 4.8 development build. The public downloads below are earlier snapshots. The latest public Godot snapshot is from December 19.
-
 ## Milestone 001 — Roadbound Prototype 01
 
 The original browser proof of concept demonstrates driving, on-foot movement, scavenging, furniture crafting, interior placement and local saves using HTML, CSS, JavaScript and Canvas. Placeholder graphics are intentional. Gameplay validation is pending.
@@ -53,3 +45,10 @@ The current development build moves Project Star X into a 3D presentation built 
 ![3D-v1-03](3D-v1-03.png)
 ![3D-v1-04](3D-v1-04.png)
 
+## Development update — A home on the road (December 23, 2026)
+
+The starter camper now has aged wood floors, sage panels, curtains and a furnished cab. From the driver's seat, you can watch the road through the windshield and see zombies wander past the side window. Switch to the overhead view to rearrange the furniture.
+
+There are now eight places to explore across two areas. Roadside has two houses and Star Freight. In Pine Crossing, you can search the aisles of Pine Mart, climb to the side gallery at Old Depot, or visit Brick House, Cedar Lodge and Buttercup Bungalow. The bungalow is the first single-story home. Each location remembers what you've collected.
+
+**Playable versions:** This update covers the private Godot 4.8 development build. The public downloads below are earlier snapshots. The latest public Godot snapshot is from December 19.
