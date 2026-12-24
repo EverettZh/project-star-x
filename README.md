@@ -51,4 +51,14 @@ The starter camper now has aged wood floors, sage panels, curtains and a furnish
 
 There are now eight places to explore across two areas. Roadside has two houses and Star Freight. In Pine Crossing, you can search the aisles of Pine Mart, climb to the side gallery at Old Depot, or visit Brick House, Cedar Lodge and Buttercup Bungalow. The bungalow is the first single-story home. Each location remembers what you've collected.
 
-**Playable versions:** This update covers the private Godot 4.8 development build. The public downloads below are earlier snapshots. The latest public Godot snapshot is from December 19.
+**Playable versions:** This update covers the private Godot 4.8 development build. The public downloads above are earlier snapshots. The latest public Godot snapshot is from December 19.
+
+![Buttercup Bungalow](images/pine_bungalow.png)
+
+![Cedar Lodge](images/pine_cottage_road.png)
+
+![Pine Mart](images/pine_mart.png)
+
+![Old Depot interior](images/pine_warehouse_in.png)
+
+![Living room sofa](images/sofa_view0.png)
