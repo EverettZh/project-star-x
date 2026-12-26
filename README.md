@@ -2,6 +2,8 @@
 
 Drive through quiet towns, search abandoned buildings, and turn a camper van into a home in a cozy post-apocalyptic survival sandbox. Project Star X is the working title of a personal, AI-assisted game development project.
 
+[Latest update · Fishing with Arthur on Coastal Highway II](#fishing-with-arthur-on-coastal-highway-ii)
+
 ## Milestone 001 — Roadbound Prototype 01
 
 The original browser proof of concept demonstrates driving, on-foot movement, scavenging, furniture crafting, interior placement and local saves using HTML, CSS, JavaScript and Canvas. Placeholder graphics are intentional. Gameplay validation is pending.
@@ -62,3 +64,33 @@ There are now eight places to explore across two areas. Roadside has two houses 
 ![Old Depot interior](images/pine_warehouse_in.png)
 
 ![Living room sofa](images/sofa_view0.png)
+
+## Fishing with Arthur on Coastal Highway II
+
+*December 25, 2026 · Godot 4.8 development build*
+
+The road now runs through Willow Creek and out to the coast. Past the lookout and the dry pumps at Tideway Market, a porch light marks Arthur Bennett’s cottage. Follow the steps down to the water and Chocolate will introduce you.
+
+![Arthur’s cottage lit up beside the coastal highway](images/coastal-highway/cottage.png)
+
+![A fire burning beside the bookshelves in Arthur’s cottage](images/coastal-highway/hearth.png)
+
+Arthur has a spare fishing rod and an empty chair beside him. Ask to join him and he’ll give you the rod to keep. Come back later and you can sit down on your own or cast from the edge of the dock. Arthur remembers which conversations you’ve had, and a check mark tells you when you’ve heard everything he has to say for now.
+
+![Arthur offers his spare rod while Chocolate sits at his feet](images/coastal-highway/arthur.png)
+
+### A quiet minute on the dock
+
+Cast, listen to the waves, and watch the float. A bite comes after 10 to 30 seconds. Reel in within three seconds and the catch is yours. Sometimes it’s a salmon, sometimes it’s an old boot, and once in a while it’s a little treasure from the seabed.
+
+![A fishing line and float on the moonlit water](images/coastal-highway/fishing.png)
+
+![Reeling in a shiner perch beside Arthur](images/coastal-highway/catch.png)
+
+### Bringing the catch home
+
+Arthur buys seafood and supplies for the cottage. Spend your Coins on a hot meal, save up for an advanced rod, or take a piece of the coast back to the camper. His wooden coffee table has room for a seashell.
+
+![Arthur’s shop showing fish prices, stock and the player’s Coin balance](images/coastal-highway/trade.png)
+
+These screenshots come from the December 25 development build. The latest downloadable Godot snapshot remains the [December 19 prototype](prototypes/godot-snapshot-2026-12-19/).
