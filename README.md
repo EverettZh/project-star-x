@@ -2,7 +2,33 @@
 
 Drive through quiet towns, search abandoned buildings, and turn a camper van into a home in a cozy post-apocalyptic survival sandbox. Project Star X is the working title of a personal, AI-assisted game development project.
 
-[Latest update · Fishing with Arthur on Coastal Highway II](#fishing-with-arthur-on-coastal-highway-ii)
+[Latest update · The road to Sunset Beach](#the-road-to-sunset-beach)
+
+## The road to Sunset Beach
+
+*December 28, 2026 · Godot 4.8 development build*
+
+This is my first Project Star X update using **GPT Pro**. I spent this pass on the stretch of highway where the forest opens onto Sunset Beach. I wanted the road to feel inviting from the camper and still have something to see when you pull over and walk.
+
+![A cream camper rounds a bend in the charcoal highway beneath tall coastal evergreens](images/sunset-beach/western-drive.jpg)
+
+**From the trees to the tide line.** Sitka spruce and western hemlock rise above ferns, shrubs and grasses. Under the canopy, moss and fallen needles give way to sandy soil as you approach the water.
+
+| Under the canopy | At the beach |
+|:---:|:---:|
+| ![Ferns and broad leaves crowd a shaded forest path](images/sunset-beach/forest-floor.jpg) | ![Grass tufts on the sand beside waves and offshore rocks](images/sunset-beach/shore.jpg) |
+
+**The same bend on foot.** I tried two asphalt finishes and chose a cool charcoal for this stretch. The yellow and white paint wears unevenly, letting individual stones show through.
+
+| Before the road pass | Current build |
+|:---:|:---:|
+| ![Earlier smooth road surface with a dashed centre line](images/sunset-beach/road-before.jpg) | ![The same view with charcoal pavement and worn double yellow lines](images/sunset-beach/road-after.jpg) |
+
+[See the aggregate and worn paint up close](images/sunset-beach/worn-paint.jpg)
+
+On an Apple M2 at 1080p, the charcoal finish averaged **90.7 FPS** across eight warmed drives on this route. The lighter finish averaged 86.7 FPS. Individual runs varied, so I’m treating the two finishes as comparable in performance.
+
+These screenshots show the development build. The [public Godot download](prototypes/godot-snapshot-2026-12-19/) is still the December 19 snapshot.
 
 ## Milestone 001 — Roadbound Prototype 01
 
