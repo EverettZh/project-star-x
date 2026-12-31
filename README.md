@@ -2,7 +2,7 @@
 
 Drive through quiet towns, search abandoned buildings, and turn a camper van into a home in a cozy post-apocalyptic survival sandbox. Project Star X is the working title of a personal, AI-assisted game development project.
 
-[Latest update · The road to Sunset Beach](#the-road-to-sunset-beach)
+[Latest update · Surfing the last light at Sunset Beach](#surfing-the-last-light-at-sunset-beach)
 
 ## Milestone 001 — Roadbound Prototype 01
 
@@ -104,3 +104,47 @@ This is my first Project Star X update using **GPT Pro**. I spent this pass on t
 On an Apple M2 at 1080p, the charcoal finish averaged **90.7 FPS** across eight warmed drives on this route. The lighter finish averaged 86.7 FPS. Individual runs varied, so I’m treating the two finishes as comparable in performance.
 
 These screenshots show the development build. The [public Godot download](prototypes/godot-snapshot-2026-12-19/) is still the December 19 snapshot.
+
+## Surfing the last light at Sunset Beach
+
+*December 30, 2026 · Sunset Beach V2.9.3 · Godot 4.8 development build*
+
+We used to watch the sunset from beside the camper. Now we can watch it through a wave.
+
+![A surfer rides beneath a sunlit curl of water, with gold spilling down the wave face](images/sunset-beach/v2.9.3/golden-barrel.png)
+
+**[Watch the ride with sound](https://github.com/EverettZh/project-star-x/raw/refs/heads/main/images/sunset-beach/v2.9.3/sunset-surf.mp4)** · 18 seconds · 1080p MP4 · 47 MB
+
+The camera follows the paddle out and the drop into the barrel. At 0:10, the view cuts to sunset.
+
+### The first build · A view from the camper
+
+In the first build, a little yellow camper sat on a wide stretch of sand. From the driver’s seat you could see straight out to the horizon. We kept that view as the forest filled in and rock shelves took shape along the bay.
+
+| The original camper | The first shoreline |
+|:---:|:---:|
+| ![Yellow camper on the sand facing the ocean](images/sunset-beach/v2.9.3/first-camper.png) | ![A wide beach stretching from the cabin to the headland](images/sunset-beach/v2.9.3/first-shore.png) |
+
+### Phase 5.4 · A sunset worth stopping for
+
+The turning point came when we lowered the sun over the water. From the parking rise, you could follow a broken trail of gold across the bay. Walk down to the tide line and the same light caught the tops of the waves, turning the foam pink against the violet headlands.
+
+![A low peach sun reflected across the bay beyond the camper and flowering grasses](images/sunset-beach/v2.9.3/sunset-rise.png)
+
+### V2.9.3 · Catching the last set
+
+These days, you can leave the camper at the water’s edge and paddle out past the small breakers. Kai will teach you how to catch a wave. Once you’re ready for a bigger ride, watch for two smaller swells. The next one lifts the board high enough to see the whole sunset over the crest.
+
+| Paddling out | On the crest |
+|:---:|:---:|
+| ![Paddling toward the approaching swell](images/sunset-beach/v2.9.3/paddling.png) | ![A surfer silhouetted against the sunset on the crest](images/sunset-beach/v2.9.3/crest.png) |
+
+Turn down the face and the horizon disappears. The camera slips under the curl with you. In daylight, the roof of the barrel glows turquoise. At sunset, a thin band of amber travels along the falling lip, just above your head.
+
+![The view from the orange board inside a turquoise barrel](images/sunset-beach/v2.9.3/inside-barrel.png)
+
+Look below the board as you come out of the barrel. That same trail of gold from the parking rise is right under your feet.
+
+![Golden light beneath the board as the wave breaks at sunset](images/sunset-beach/v2.9.3/sunset-ride.png)
+
+These images and the video show the development build. The [public Godot download](prototypes/godot-snapshot-2026-12-19/) remains the December 19 snapshot.
