@@ -2,7 +2,7 @@
 
 Drive through quiet towns, search abandoned buildings, and turn a camper van into a home in a cozy post-apocalyptic survival sandbox. Project Star X is the working title of a personal, AI-assisted game development project.
 
-[Latest update · Surfing the last light at Sunset Beach](#surfing-the-last-light-at-sunset-beach)
+[Latest update · A walk with Chocolate](#a-walk-with-chocolate)
 
 ## Milestone 001 — Roadbound Prototype 01
 
@@ -148,3 +148,53 @@ Look below the board as you come out of the barrel. That same trail of gold from
 ![Golden light beneath the board as the wave breaks at sunset](images/sunset-beach/v2.9.3/sunset-ride.png)
 
 These images and the video show the development build. The [public Godot download](prototypes/godot-snapshot-2026-12-19/) remains the December 19 snapshot.
+
+## The traveller steps out of the camper
+
+*December 31, 2026 · V3.2.1 to V3.3.2 · Godot 4.8 development build*
+
+### V3.2.1 · On foot at Sunset Beach
+
+The last time we visited this stretch of sand, we were looking out from a surfboard. This time we’re walking back along the shore. In third person you can pick out the traveller’s orange jacket and backpack even as the sun dips behind the headland.
+
+![The traveller walks along the edge of the surf as the setting sun leaves a gold reflection on the sand](images/sunset-beach/v3.2.1/evening-walk.png)
+
+### V3.3.2 · A familiar face
+
+Watch the traveller’s feet when you let go of the controls. His stride shortens as he slows down and settles over his boots. Turn the camera around and you can catch the smaller changes, too. A lock of hair curls back just above the frames of his glasses, and one corner of his mouth lifts a little before the other when he smiles.
+
+| On the dunes | Back at the camper |
+|:---:|:---:|
+| ![A daylight portrait of the traveller with dark hair and thin glasses, with the forest behind him](images/sunset-beach/v3.3.2/daylight.jpg) | ![Warm sunset light falls across the traveller’s face beside the open camper door](images/sunset-beach/v3.3.2/by-the-camper.jpg) |
+
+## A walk with Chocolate
+
+*January 2, 2027 · V3.4.7 to V3.4.8 · Godot 4.8 development build*
+
+### V3.4.7 · Two sets of tracks
+
+Start running along the water and Chocolate breaks into a gallop to catch up. Stop and turn around. For a few seconds she’s still panting, even after her paws have come to a stop.
+
+![Chocolate the husky gallops along the sand with a breaking wave behind her](images/sunset-beach/v3.4.7/shoreline-run.jpg)
+
+**[Watch Chocolate on Sunset Beach](https://github.com/EverettZh/project-star-x/raw/refs/heads/main/images/sunset-beach/v3.4.7/chocolate.mp4)** · 20 seconds · Silent MP4 · 10 MB
+
+At 0:05 you can see her catch her breath. Just after 0:12 the camera switches from following her along the shore to seeing her through the traveller’s eyes.
+
+| Catching her breath | Watching the waves |
+|:---:|:---:|
+| ![Chocolate looks up, tongue out, with paw prints trailing behind her](images/sunset-beach/v3.4.7/catching-her-breath.jpg) | ![Chocolate in profile, her white muzzle outlined against the sunlit water](images/sunset-beach/v3.4.7/watching-the-waves.jpg) |
+
+Press **H** to ask Chocolate to sit. Give her a quiet moment and she’ll stretch out her front paws and lower her chin to the sand. You can still pet her with **K**. In first person you’ll see her close her eyes and lean into your hand. In third person the traveller kneels beside her so she can stay right where she is.
+
+| First person | Third person |
+|:---:|:---:|
+| ![Chocolate closes her eyes as the traveller strokes the fur between her ears](images/sunset-beach/v3.4.7/ear-rub.jpg) | ![The traveller kneels to pet Chocolate while she lies on the beach](images/sunset-beach/v3.4.7/resting.jpg) |
+
+Press **H** again when you’re ready to walk. She’ll get up and follow you.
+
+### V3.4.8 · Taking the same route twice
+
+A drive through the trees, a sprint down the slope, a pause to pet Chocolate. We can now repeat that trip with the same controls and camera angles in each build. It helps us find the moments when movement feels uneven, even on a trip that runs smoothly overall.
+
+These screenshots and the film show the development build. The [public Godot download](prototypes/godot-snapshot-2026-12-19/) is still the December 19 snapshot.
